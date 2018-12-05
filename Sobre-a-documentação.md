@@ -1,4 +1,3 @@
-Engenharia-de-Software
 Esse Wiki foi criado como repositório da documentação do sistema de vídeo locadora que desenvolvido para a disciplina de Engenharia de Software do Mestrado Profissional - UFPE
 
 Integrantes da Equipe:
