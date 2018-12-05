@@ -1,0 +1,92 @@
+Vídeo Locadora é um projeto criado por estudantes da disciplina de Engenharia de Software do Mestrado Profissional em Gestão de T.I da UFPE.<br /><br />
+**Essa documentação teve como referência o seguinte projeto:** https://github.com/fga-eps-mds/Owla/wiki
+
+### Product Owner
+
+***
+
+<table class="table table-bordered">
+  <thead>
+    <tr>
+      <th scope="col">Nome</th>
+      <th scope="col">Lattes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Vinícius Cardoso Garcia</th>
+      <td>http://lattes.cnpq.br/6613487636748832</td>
+    </tr>
+ </tbody>
+</table>
+
+
+
+### Equipe de Desenvolvimento
+
+***
+
+<table class="table table-bordered">
+  <thead>
+    <tr>
+      <th scope="col">Nome</th>
+      <th scope="col">Email</th>
+      <th scope="col">Outras Atribuições</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Issac Brigido</th>
+      <td>ibrs@cin.ufpe.br</td>
+      <td> N/A </td>
+    </tr>
+    <tr>
+      <th scope="row">Jhonnatas Alencar</th>
+      <td>jjasa@cin.ufpe.br</td>
+      <td>**Scrum Master**</td>
+     </tr>
+   </tbody>
+</table>
+
+
+### Analista de Negócio
+
+***
+
+<table class="table table-bordered">
+  <thead>
+    <tr>
+      <th scope="col">Nome</th>
+      <th scope="col">Email</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Márcio</th>
+      <td>email</td>
+    </tr>
+ </tbody>
+</table>
+
+### Analista de Sistemas
+
+***
+
+<table class="table table-bordered">
+  <thead>
+    <tr>
+      <th scope="col">Nome</th>
+      <th scope="col">Email</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Paulo José T. Santos</th>
+      <td>email</td>
+    </tr>
+ </tbody>
+</table>
+
+
+***
+
