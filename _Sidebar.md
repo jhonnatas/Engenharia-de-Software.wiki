@@ -1,6 +1,6 @@
 *  [Vídeo Locadora](https://github.com/jhonnatas/Engenharia-de-Software/wiki/V%C3%ADdeo-Locadora)
-* Product BackLog
-* Stack do Projeto
+*  [Product Backlog](https://github.com/jhonnatas/Engenharia-de-Software/wiki/Product-BackLog)
+Stack do Projeto
 
 
 
