@@ -1,3 +1,3 @@
 ### Clique no link abaixo para acessa o Product Backlog:
 
-[Product Backlog](encurtador.com.br/xyzJ2)
+https://docs.google.com/spreadsheets/d/1BDAj01_R-cmyHvRcjuWNGKkRaEP2PqgKuWt53hk7p7A/edit
