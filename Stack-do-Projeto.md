@@ -5,6 +5,7 @@
 * Rspec
 ### Bibliotecas(gems):
 * Devise
+* Cucumber
 * Rspec
 * Shoulda-matchers
 * Better errors
@@ -16,4 +17,4 @@
 ### Versionamento:
 * Git/GitHub
 ### Hospedagem
-Heroku
+* Heroku
