@@ -1,4 +1,4 @@
-****Stack do Projeto
+## Stack do Projeto
 ### Desenvolvimento
 * Ruby on Rails Versão 4.2.18
 * ImageMagick
