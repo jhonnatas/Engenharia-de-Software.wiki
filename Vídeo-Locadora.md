@@ -1,7 +1,7 @@
 Vídeo Locadora é um projeto criado por estudantes da disciplina de Engenharia de Software do Mestrado Profissional em Gestão de T.I da UFPE.<br /><br />
 **Essa documentação teve como referência o seguinte projeto:** https://github.com/fga-eps-mds/Owla/wiki
 
-### Product Owner
+### Cliente
 
 ***
 
