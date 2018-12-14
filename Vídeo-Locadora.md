@@ -38,12 +38,12 @@ Vídeo Locadora é um projeto criado por estudantes da disciplina de Engenharia 
     <tr>
       <th scope="row">Issac Brigido</th>
       <td>ibrs@cin.ufpe.br</td>
-      <td> N/A </td>
+      <td> Scrum Master </td>
     </tr>
     <tr>
       <th scope="row">Jhonnatas Alencar</th>
       <td>jjasa@cin.ufpe.br</td>
-      <td>**Scrum Master**</td>
+      <td>Desenvolvedor</td>
      </tr>
    </tbody>
 </table>
@@ -63,7 +63,7 @@ Vídeo Locadora é um projeto criado por estudantes da disciplina de Engenharia 
   <tbody>
     <tr>
       <th scope="row">Márcio</th>
-      <td>email</td>
+      <td>mpg3@cin.ufpe.br</td>
     </tr>
  </tbody>
 </table>
@@ -82,7 +82,7 @@ Vídeo Locadora é um projeto criado por estudantes da disciplina de Engenharia 
   <tbody>
     <tr>
       <th scope="row">Paulo José T. Santos</th>
-      <td>email</td>
+      <td>pjts@cin.ufpe.br</td>
     </tr>
  </tbody>
 </table>
