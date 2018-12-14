@@ -1,4 +1,4 @@
-Esse Wiki foi criado como repositório de toda a documentação do sistema de vídeo locadora desenvolvido para a disciplina de Engenharia de Software do Mestrado Profissional/Gestão em T.I - UFPE
+Esse Wiki foi criado como repositório de toda a documentação do sistema de vídeo locadora que será desenvolvido para a disciplina de Engenharia de Software do Mestrado Profissional/Gestão em T.I - UFPE
 
 Integrantes da Equipe:
 
