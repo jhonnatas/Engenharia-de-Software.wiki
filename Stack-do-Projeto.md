@@ -1,9 +1,10 @@
 ## Stack do Projeto
 ### Desenvolvimento
-* Ruby on Rails Versão 4.2.18
+* Ruby 2.4.0
+* Ruby on Rails Versão 5.2.2
 * ImageMagick
 * Rspec
-### Bibliotecas(gems):
+### Bibliotecas(gems) mais relevantes:
 * Devise
 * Cucumber
 * Rspec
