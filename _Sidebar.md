@@ -10,8 +10,8 @@
 * [__Planilha de planejamento das sprints__](https://docs.google.com/spreadsheets/d/112iTNxYrc7Axks1EJTo3Oz-qT1_b2pkagDP1SUS9yHk/edit#gid=1182835298)
 
 * **Sprint 0**
-* Planejamento
-* Resultado
+*  [Planejamento] (https://docs.google.com/document/d/1T0fgDYSSpaGa5AenpH_a3q3L-X4xo5nXm-wui0-MuMI)
+*  [Resultado] (https://docs.google.com/document/d/1RYun1BVotURoPPXpikhJoXcqw0q5e-fYxLOn4tTcsrM)
 * **Sprint 1**
 *  [Sprint 01 Backlog](https://github.com/jhonnatas/Engenharia-de-Software/projects/4)
 *  [Planejamento](https://docs.google.com/document/d/1rWFTAncuaOEmWET2632ks-fRBT5W05_9gHB67QfM0Nc)
