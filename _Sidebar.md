@@ -22,8 +22,8 @@
 *  [Resultado](https://docs.google.com/document/d/1ujUztK7vpI3TtZKFzv7pmBFp-7m9Mhy38Zs7wi47hUU)
 * **Sprint 3**
 *  [Sprint 03 Backlog](https://github.com/jhonnatas/Engenharia-de-Software/projects/6)
-* Planejamento
-* Resultado
+* [Planejamento](https://docs.google.com/document/d/1D5r0prGrKmL6aM_Haf0ry02SrkIG5z93II_qBLa5u10)
+* [Resultado](https://docs.google.com/document/d/1edNs1iB55t8ZO_I8QBSrQQq6iMpj6i_1cm-buJ0NgTs)
 * **Sprint 4**
 * Planejamento
 * Resultado
