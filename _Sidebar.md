@@ -6,7 +6,7 @@
 *  [Documento de Arquitetura](https://docs.google.com/document/d/1qA-4vUgFQpCB7iTaUYAKi2KbzYFIub55gieuP_xnRpg)
 *  [Postmortem do Projeto](https://docs.google.com/document/d/1eho_SXhcL-ukpqkM4iWpEBYw9IZTw3iGOrJrt1yKO-U)
 *  [Relatório Teste de Aceitação](https://drive.google.com/drive/folders/1h5A3fX_fWq_w2_oxIPH4AePZadcHhoFa)
-*  [Relatório Final]()
+*  [Relatório Final](https://docs.google.com/document/d/1WqeboRPtN8fhvcqiLyzEQ3aixLUoBOgPzqf9YntPt28)
 
 
 
