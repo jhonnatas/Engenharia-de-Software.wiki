@@ -30,6 +30,6 @@
 * **Sprint 4**
 * [Sprint 04 Backlog](https://github.com/jhonnatas/Engenharia-de-Software/projects/7)
 * [Planejamento](https://docs.google.com/document/d/1_c49rLxGSp-Sk48Ch6bT65UgzAYTp7df-r5IthhVREY)
-* Resultado
+* [Resultado](https://docs.google.com/document/d/1uLrwInwExlhD10V4HcbZLsDt8wExe4H1_Tk98qAbJfQ)
 
 
